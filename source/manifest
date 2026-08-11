@@ -1,0 +1,18 @@
+#
+#  Roku Channel Manifest File
+#  Full spec at bit.ly/roku-manifest-file
+#
+
+##   Channel Details
+title=Pavement Pursuit
+major_version=1
+minor_version=0
+build_version=00001
+
+##   Channel Assets
+#### No poster/splash art yet - add mm_icon_focus_*/splash_screen_* here
+#### before packaging for the Channel Store (see Invasion of the Space
+#### Pigs' manifest for the field names/sizes).
+
+splash_color=#0B0B14
+splash_min_time=800

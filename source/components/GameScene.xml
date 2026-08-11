@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="GameScene" extends="Scene">
+    <interface>
+        <field id="quitRequested" type="boolean" />
+    </interface>
+    <children>
+        <!-- ===================== Splash ===================== -->
+        <Group id="splashGroup">
+            <Rectangle color="0x0B0B14FF" translation="[0,0]" width="1280" height="720" />
+            <Label id="splashTitle" text="PAVEMENT PURSUIT" translation="[0,260]" width="1280" horizAlign="center" color="0xFFD966FF" />
+            <Label id="splashByline" text="by William Lasiewicz" translation="[0,340]" width="1280" horizAlign="center" color="0xEDEAF5FF" />
+            <Label id="splashPrompt" text="PRESS OK TO START" translation="[0,460]" width="1280" horizAlign="center" color="0x9C93B8FF" />
+        </Group>
+
+        <!-- ===================== Menu ===================== -->
+        <Group id="menuGroup" visible="false">
+            <Rectangle color="0x0B0B14FF" translation="[0,0]" width="1280" height="720" />
+            <Label id="menuTitle" text="PAVEMENT PURSUIT" translation="[0,140]" width="1280" horizAlign="center" color="0xFFD966FF" />
+            <Label id="menuHighScore" text="HIGH SCORE: 0" translation="[0,220]" width="1280" horizAlign="center" color="0x6FE28AFF" />
+            <Label id="menuOptionNewGame" text="NEW GAME" translation="[0,340]" width="1280" horizAlign="center" color="0xFFFFFFFF" />
+            <Label id="menuOptionExit" text="EXIT" translation="[0,400]" width="1280" horizAlign="center" color="0x9C93B8FF" />
+        </Group>
+
+        <!-- ===================== Racing world ===================== -->
+        <Group id="worldGroup" visible="false">
+            <Rectangle id="skyRect" color="0x1B1B3AFF" translation="[0,0]" width="1280" height="170" />
+            <Rectangle id="grassRect" color="0x2E7D32FF" translation="[0,170]" width="1280" height="550" />
+
+            <Group id="roadGroup" />
+            <Group id="carsGroup" />
+
+            <Group id="playerCarGroup" translation="[595,636]">
+                <Poster id="playerCarPoster" uri="pkg:/images/player_car.png" translation="[0,0]" width="110" height="62" />
+            </Group>
+
+            <Poster id="explosionPoster" uri="pkg:/images/explosion.png" visible="false" width="150" height="150" />
+
+            <!-- HUD -->
+            <Label id="scoreLabel" text="SCORE: 0" translation="[40,20]" color="0xFFFFFFFF" />
+            <Label id="highScoreLabel" text="HIGH: 0" translation="[520,20]" color="0xFFD966FF" />
+            <Label id="livesLabel" text="CARS: 3" translation="[1080,20]" color="0xFFFFFFFF" />
+            <Label id="timeLabel" text="TIME: 60" translation="[40,55]" color="0xFF5555FF" />
+            <Label id="stageLabel" text="STAGE 1" translation="[1080,55]" color="0x9C93B8FF" />
+            <Label id="speedLabel" text="000 MPH" translation="[540,660]" width="200" horizAlign="center" color="0xFFFFFFFF" />
+            <Label id="messageLabel" text="" translation="[0,300]" width="1280" horizAlign="center" color="0xFFD966FF" visible="false" />
+            <Label id="offRoadLabel" text="GET BACK ON TRACK!" translation="[0,105]" width="1280" horizAlign="center" color="0xFF7A3DFF" visible="false" />
+        </Group>
+
+        <!-- ===================== Game over overlay ===================== -->
+        <Group id="gameOverGroup" visible="false">
+            <Rectangle color="0x000000CC" translation="[0,0]" width="1280" height="720" />
+            <Label id="gameOverTitle" text="" translation="[0,260]" width="1280" horizAlign="center" color="0xFF5555FF" />
+            <Label id="gameOverScore" text="" translation="[0,330]" width="1280" horizAlign="center" color="0xFFFFFFFF" />
+            <Label id="gameOverPrompt" text="PRESS OK FOR MENU" translation="[0,400]" width="1280" horizAlign="center" color="0x9C93B8FF" />
+        </Group>
+
+        <Timer id="tickTimer" duration="0.03" repeat="true" />
+        <Timer id="crashTimer" duration="2.0" repeat="false" />
+        <Timer id="bannerTimer" duration="1.5" repeat="false" />
+        <Timer id="phaseTimer" duration="2.0" repeat="false" />
+
+        <Audio id="sfxAudio" />
+    </children>
+
+    <script type="text/brightscript" uri="pkg:/source/GameScene.brs" />
+</component>

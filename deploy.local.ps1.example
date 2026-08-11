@@ -1,0 +1,6 @@
+# Local Roku dev device settings. Copy this file to deploy.local.ps1
+# (gitignored) and fill in your device's info.
+
+$env:ROKU_DEV_TARGET = "REPLACE_ME_ROKU_IP"
+$env:ROKU_DEV_USER = "rokudev"
+$env:ROKU_DEV_PASSWORD = "REPLACE_ME_DEV_PASSWORD"
