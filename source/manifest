@@ -10,9 +10,17 @@ minor_version=0
 build_version=00001
 
 ##   Channel Assets
-#### No poster/splash art yet - add mm_icon_focus_*/splash_screen_* here
-#### before packaging for the Channel Store (see Invasion of the Space
-#### Pigs' manifest for the field names/sizes).
+###  Main Menu Icons / Channel Poster Artwork
+#### Image sizes are FHD: 540x405px | HD: 290x218px | SD: 214x144px
+mm_icon_focus_fhd=pkg:/images/icon_fhd.png
+mm_icon_focus_hd=pkg:/images/icon_hd.png
+mm_icon_focus_sd=pkg:/images/icon_sd.png
+
+###  Splash Screen + Loading Screen Artwork
+#### Image sizes are FHD: 1920x1080px | HD: 1280x720px | SD: 720x480px
+splash_screen_fhd=pkg:/images/splash_fhd.jpg
+splash_screen_hd=pkg:/images/splash_hd.jpg
+splash_screen_sd=pkg:/images/splash_sd.jpg
 
 splash_color=#0B0B14
 splash_min_time=800
